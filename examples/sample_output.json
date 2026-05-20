@@ -1,0 +1,7 @@
+[
+  {
+    "input": "Product Title: ASUS ROG Strix G16 Gaming Laptop",
+    "output": "The estimated price on Amazon is $1,299.99.",
+    "metadata": {"asin": "B0CXYZ1234", "rating": 4.5, "scraped_at": "2026-05-21T10:30:00Z"}
+  }
+]
